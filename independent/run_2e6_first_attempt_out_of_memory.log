@@ -1,0 +1,25 @@
+[     1.0s    17MB] p(100000) done, 1151 bits
+[     4.9s    39MB] p(200000) done, 1635 bits
+[    10.9s    65MB] p(300000) done, 2006 bits
+[    18.2s    96MB] p(400000) done, 2320 bits
+[    28.3s   130MB] p(500000) done, 2596 bits
+[    40.5s   167MB] p(600000) done, 2845 bits
+[    58.0s   207MB] p(700000) done, 3074 bits
+[    79.2s   250MB] p(800000) done, 3288 bits
+[   105.2s   295MB] p(900000) done, 3489 bits
+[   137.9s   343MB] p(1000000) done, 3678 bits
+[   174.7s   392MB] p(1100000) done, 3859 bits
+[   217.5s   444MB] p(1200000) done, 4031 bits
+[   268.5s   498MB] p(1300000) done, 4197 bits
+[   336.4s   553MB] p(1400000) done, 4356 bits
+[   410.5s   611MB] p(1500000) done, 4510 bits
+[   491.7s   671MB] p(1600000) done, 4658 bits
+[   573.0s   732MB] p(1700000) done, 4802 bits
+[   659.9s   794MB] p(1800000) done, 4942 bits
+[   745.4s   859MB] p(1900000) done, 5078 bits
+[   838.5s   925MB] p(2000000) done, 5210 bits
+[   838.5s   925MB] partitions computed up to 2000000
+[   838.5s   925MB] known p(100): OK
+[   838.5s   925MB] known p(200): OK
+[   838.5s   925MB] known p(1000): OK
+[   838.5s   928MB] HRR spot checks: 50 values, 0 mismatches
