@@ -1,0 +1,13 @@
+[   46.5] p(n) mod 88 primes, n<=2000000
+[   57.6] CRT done, p(N) has 5210 bits, mismatches with the extra prime / Rademacher values: 0
+[  123.7] 32 block products
+[ 1033.4] accumulated remainders for blocks
+[ 1340.0] blocks 5/32
+[ 1487.3] blocks 10/32
+[ 1638.9] blocks 15/32
+[ 1740.1] blocks 20/32
+[ 1830.0] blocks 25/32
+[ 1917.3] blocks 30/32
+n without a new prime: 1 7 8 9 10 11 12 14 15 16 17 18 19 21 24 33 38 39 82 97
+n with a new prime: 1999980 ; c_n certified to have two distinct primes: 0 ; F(N) >= 1999980
+[ 1922.5] end
